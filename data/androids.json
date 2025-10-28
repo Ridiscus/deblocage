@@ -1,0 +1,504 @@
+{
+  "data": [
+    {
+    "price_root": 5000,
+    "brand": "Samsung",
+    "year": "2019",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Galaxy A10",
+    "price_frp": 8000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 6000,
+    "brand": "Samsung",
+    "year": "2019",
+    "price_flash": 7000,
+    "available": true,
+    "model": "Galaxy A20",
+    "price_frp": 9000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 6000,
+    "brand": "Samsung",
+    "year": "2019",
+    "price_flash": 7000,
+    "available": true,
+    "model": "Galaxy A30",
+    "price_frp": 10000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 7000,
+    "brand": "Samsung",
+    "year": "2019",
+    "price_flash": 8000,
+    "available": true,
+    "model": "Galaxy A50",
+    "price_frp": 12000,
+    "price_unlock": 6000
+  },
+  {
+    "price_root": 8000,
+    "brand": "Samsung",
+    "year": "2020",
+    "price_flash": 9000,
+    "available": true,
+    "model": "Galaxy S20",
+    "price_frp": 15000,
+    "price_unlock": 8000
+  },
+  {
+    "price_root": 8000,
+    "brand": "Samsung",
+    "year": "2020",
+    "price_flash": 9000,
+    "available": true,
+    "model": "Galaxy S20 Plus",
+    "price_frp": 15000,
+    "price_unlock": 8000
+  },
+  {
+    "price_root": 9000,
+    "brand": "Samsung",
+    "year": "2020",
+    "price_flash": 10000,
+    "available": true,
+    "model": "Galaxy S20 Ultra",
+    "price_frp": 18000,
+    "price_unlock": 10000
+  },
+  {
+    "price_root": 6000,
+    "brand": "Samsung",
+    "year": "2020",
+    "price_flash": 7000,
+    "available": true,
+    "model": "Galaxy A51",
+    "price_frp": 11000,
+    "price_unlock": 6000
+  },
+  {
+    "price_root": 7000,
+    "brand": "Samsung",
+    "year": "2020",
+    "price_flash": 8000,
+    "available": true,
+    "model": "Galaxy A71",
+    "price_frp": 12000,
+    "price_unlock": 7000
+  },
+  {
+    "price_root": 9000,
+    "brand": "Samsung",
+    "year": "2021",
+    "price_flash": 10000,
+    "available": true,
+    "model": "Galaxy S21",
+    "price_frp": 16000,
+    "price_unlock": 9000
+  },
+  {
+    "price_root": 9000,
+    "brand": "Samsung",
+    "year": "2021",
+    "price_flash": 10000,
+    "available": true,
+    "model": "Galaxy S21 Plus",
+    "price_frp": 16000,
+    "price_unlock": 9000
+  },
+  {
+    "price_root": 10000,
+    "brand": "Samsung",
+    "year": "2021",
+    "price_flash": 11000,
+    "available": true,
+    "model": "Galaxy S21 Ultra",
+    "price_frp": 19000,
+    "price_unlock": 11000
+  },
+  {
+    "price_root": 7000,
+    "brand": "Samsung",
+    "year": "2021",
+    "price_flash": 8000,
+    "available": true,
+    "model": "Galaxy A52",
+    "price_frp": 12000,
+    "price_unlock": 7000
+  },
+  {
+    "price_root": 8000,
+    "brand": "Samsung",
+    "year": "2021",
+    "price_flash": 9000,
+    "available": true,
+    "model": "Galaxy A72",
+    "price_frp": 13000,
+    "price_unlock": 8000
+  },
+  {
+    "price_root": 10000,
+    "brand": "Samsung",
+    "year": "2022",
+    "price_flash": 11000,
+    "available": true,
+    "model": "Galaxy S22",
+    "price_frp": 17000,
+    "price_unlock": 10000
+  },
+  {
+    "price_root": 10000,
+    "brand": "Samsung",
+    "year": "2022",
+    "price_flash": 11000,
+    "available": true,
+    "model": "Galaxy S22 Plus",
+    "price_frp": 17000,
+    "price_unlock": 10000
+  },
+  {
+    "price_root": 11000,
+    "brand": "Samsung",
+    "year": "2022",
+    "price_flash": 12000,
+    "available": true,
+    "model": "Galaxy S22 Ultra",
+    "price_frp": 20000,
+    "price_unlock": 12000
+  },
+  {
+    "price_root": 11000,
+    "brand": "Samsung",
+    "year": "2023",
+    "price_flash": 12000,
+    "available": true,
+    "model": "Galaxy S23",
+    "price_frp": 18000,
+    "price_unlock": 11000
+  },
+  {
+    "price_root": 11000,
+    "brand": "Samsung",
+    "year": "2023",
+    "price_flash": 12000,
+    "available": true,
+    "model": "Galaxy S23 Plus",
+    "price_frp": 18000,
+    "price_unlock": 11000
+  },
+  {
+    "price_root": 12000,
+    "brand": "Samsung",
+    "year": "2023",
+    "price_flash": 13000,
+    "available": true,
+    "model": "Galaxy S23 Ultra",
+    "price_frp": 22000,
+    "price_unlock": 13000
+  },
+  {
+    "price_root": 12000,
+    "brand": "Samsung",
+    "year": "2024",
+    "price_flash": 13000,
+    "available": true,
+    "model": "Galaxy S24",
+    "price_frp": 19000,
+    "price_unlock": 12000
+  },
+  {
+    "price_root": 12000,
+    "brand": "Samsung",
+    "year": "2024",
+    "price_flash": 13000,
+    "available": true,
+    "model": "Galaxy S24 Plus",
+    "price_frp": 19000,
+    "price_unlock": 12000
+  },
+  {
+    "price_root": 13000,
+    "brand": "Samsung",
+    "year": "2024",
+    "price_flash": 14000,
+    "available": true,
+    "model": "Galaxy S24 Ultra",
+    "price_frp": 23000,
+    "price_unlock": 14000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Huawei",
+    "year": "2019",
+    "price_flash": 5000,
+    "available": true,
+    "model": "P30 Lite",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 6000,
+    "brand": "Huawei",
+    "year": "2019",
+    "price_flash": 7000,
+    "available": true,
+    "model": "P30",
+    "price_frp": 10000,
+    "price_unlock": 6000
+  },
+  {
+    "price_root": 7000,
+    "brand": "Huawei",
+    "year": "2019",
+    "price_flash": 8000,
+    "available": true,
+    "model": "P30 Pro",
+    "price_frp": 12000,
+    "price_unlock": 7000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Huawei",
+    "year": "2020",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Y6p",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Huawei",
+    "year": "2020",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Y7p",
+    "price_frp": 9000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 7000,
+    "brand": "Huawei",
+    "year": "2020",
+    "price_flash": 8000,
+    "available": true,
+    "model": "P40 Lite",
+    "price_frp": 11000,
+    "price_unlock": 7000
+  },
+  {
+    "price_root": 8000,
+    "brand": "Huawei",
+    "year": "2020",
+    "price_flash": 9000,
+    "available": true,
+    "model": "P40",
+    "price_frp": 13000,
+    "price_unlock": 8000
+  },
+  {
+    "price_root": 9000,
+    "brand": "Huawei",
+    "year": "2020",
+    "price_flash": 10000,
+    "available": true,
+    "model": "P40 Pro",
+    "price_frp": 15000,
+    "price_unlock": 9000
+  },
+  {
+    "price_root": 3000,
+    "brand": "Infinix",
+    "year": "2020",
+    "price_flash": 4000,
+    "available": true,
+    "model": "Hot 9",
+    "price_frp": 6000,
+    "price_unlock": 3000
+  },
+  {
+    "price_root": 3000,
+    "brand": "Infinix",
+    "year": "2020",
+    "price_flash": 4000,
+    "available": true,
+    "model": "Hot 10",
+    "price_frp": 6000,
+    "price_unlock": 3000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Infinix",
+    "year": "2021",
+    "price_flash": 5000,
+    "available": true,
+    "model": "Note 10",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Infinix",
+    "year": "2021",
+    "price_flash": 5000,
+    "available": true,
+    "model": "Note 10 Pro",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Infinix",
+    "year": "2021",
+    "price_flash": 5000,
+    "available": true,
+    "model": "Hot 11",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Infinix",
+    "year": "2022",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Note 12",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Infinix",
+    "year": "2022",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Hot 12",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Infinix",
+    "year": "2023",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Note 30",
+    "price_frp": 9000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Infinix",
+    "year": "2023",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Hot 30",
+    "price_frp": 9000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Tecno",
+    "year": "2020",
+    "price_flash": 5000,
+    "available": true,
+    "model": "Spark 6",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Tecno",
+    "year": "2021",
+    "price_flash": 5000,
+    "available": true,
+    "model": "Spark 7",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Tecno",
+    "year": "2021",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Camon 17",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Tecno",
+    "year": "2022",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Spark 9",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 6000,
+    "brand": "Tecno",
+    "year": "2023",
+    "price_flash": 7000,
+    "available": true,
+    "model": "Camon 20",
+    "price_frp": 9000,
+    "price_unlock": 6000
+  },
+  {
+    "price_root": 4000,
+    "brand": "Xiaomi",
+    "year": "2020",
+    "price_flash": 5000,
+    "available": true,
+    "model": "Redmi 9",
+    "price_frp": 7000,
+    "price_unlock": 4000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Xiaomi",
+    "year": "2020",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Redmi Note 9",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 5000,
+    "brand": "Xiaomi",
+    "year": "2021",
+    "price_flash": 6000,
+    "available": true,
+    "model": "Redmi 10",
+    "price_frp": 8000,
+    "price_unlock": 5000
+  },
+  {
+    "price_root": 6000,
+    "brand": "Xiaomi",
+    "year": "2021",
+    "price_flash": 7000,
+    "available": true,
+    "model": "Redmi Note 10",
+    "price_frp": 9000,
+    "price_unlock": 6000
+  },
+  {
+    "price_root": 7000,
+    "brand": "Xiaomi",
+    "year": "2022",
+    "price_flash": 8000,
+    "available": true,
+    "model": "Redmi Note 11",
+    "price_frp": 10000,
+    "price_unlock": 7000
+  }
+  ]
+}
